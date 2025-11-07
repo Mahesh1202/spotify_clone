@@ -1,0 +1,19 @@
+/.venv
+/README.md
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.env
+venv/
+env/
+
+# Django stuff:
+*.sqlite3
+/media
+/static_root
+
+# VS Code files:
+.vscode/
